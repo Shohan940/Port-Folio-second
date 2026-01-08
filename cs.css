@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.containt{
+    width: 71%; max-width: 1140px; margin: 0 auto;
+}
+/* start header disinge......... */
+
+/* navber desinge ..............*/
+#navber .cont{
+    display: flex;
+    gap:58px;
+    list-style-type: none;
+
+    
+}
+#navber .cont a{
+    text-decoration: none;
+    font-size: 24px;
+    color: rgb(228, 212, 212);
+}
+
+/* banner desinge............ */
+#heading-bar{
+    width: 71%; max-width: 1140px; margin: 0 auto;
+    height: 700px;
+    display: flex;
+    background-color: rgb(45, 44, 44);
+
+}
+
+#heading-bar .introduse-my{
+    width: 600px;
+    
+    
+}
+.introduse-my .self{
+    width: 391px;
+    height: 334px;
+    /* background-color: rgb(57, 151, 154); */
+    color: white;
+    /* text-align: center; */
+    margin: 150px 85px 0px 150px;
+
+}
+.introduse-my .self h1{
+    font-family:Serif;
+    font-size: 64px;
+
+}
+
+.self p{
+    font-size: 16px;
+    margin-top: 49px;
+    font-weight: 400px;
+    color: #dfd6d6;
+}
+
+
+
+.center {
+  position: relative;
+  height: 100%;
+  background: #687acc;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.center img {
+    width: 100%; 
+    max-width: 380px; 
+    height: auto;
+    object-fit: contain;
+}
+
+#heading-bar .compelete-contest{
+    width: 424px;
+    /* background-color: rgb(202, 139, 61); */
+    color:#dfd6d6;
+
+}
+.compelete-contest li{
+    /* line-height: 50px; */
+    font-size: 18px;
+    margin: 80px 0px 0px 20px;
+}
+
+/* section desinge */
+.box{
+    height: 435px;
+    color: #d4c9c9;
+    background-color: rgb(24, 24, 24);
+    text-align: center;
+    padding-top: 250px;
+}
+.box h1{
+    font-size: 96px;
+    font-weight: 400px;
+}
+.box h2{
+    font-size: 36px;
+    font-weight: 500px;
+}
+
+/* footer desinge */
+
+footer{
+    background-color: rgb(19, 18, 18);
+}
+#all-in{
+    
+    display: flex;
+    /* margin-top: 274px; */
+    justify-content: space-between;
+
+}
+
+#all-in .footer-right{
+    width:400px ;
+    height: 1016px;
+    color: #c2baba;
+    margin-top: 274px;
+    padding-right: 10px;
+    margin-right: 50px;
+}
+.footer-right p{
+    font-size: 25px;
+    font-weight: 400px;
+    line-height: 35px;
+    margin-bottom: 20px;
+}
+
+.footer-right, .footer-left{
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-right h2, .footer-left h2{
+    font-size:48px ;
+    font-weight: 400px;
+    margin-bottom: 128px;
+    text-align: center;
+}
+
+#all-in .footer-left{
+    color:#c2baba;
+    margin-top: 274px;
+}
+.footer-left h3{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 400px;
+    margin-bottom: 44px;
+}
+.footer-left img{
+    margin-bottom: 64px;
+    justify-content: center;
+    
+    border-radius: 10px;
+    padding-left: 10px;
+}
+#img-padding img{
+    padding-left: 20px;
+}
